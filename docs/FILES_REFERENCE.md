@@ -1,5 +1,7 @@
 # Ready4Hire Auth Implementation - Files Reference
 
+> **Note (docs review):** Historical file inventory written during the auth migration. It lists these guides at the repository root; they now live in `docs/`. Several sections still describe phone OTP. See the [main README](../README.md) for the current structure.
+
 ## 📋 Complete File Inventory
 
 ### NEW FILES CREATED (13 total)

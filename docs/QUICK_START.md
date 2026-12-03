@@ -1,5 +1,7 @@
 # Ready4Hire - Quick Start Guide
 
+> **Note (docs review):** This guide predates the current README. The server also needs `MONGO_URI` and `GROQ_API_KEY` in `server/.env` (see `server/.env.example`). The backend reads `server/serviceAccountKey.json` directly, so setting `GOOGLE_APPLICATION_CREDENTIALS` is not required. See the [main README](../README.md) for the verified setup.
+
 ## Before You Start
 
 You **MUST** have a Firebase project with Email/Password and Google Sign-In enabled. If you don't have one yet:

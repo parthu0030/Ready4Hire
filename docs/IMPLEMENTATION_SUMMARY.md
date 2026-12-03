@@ -1,5 +1,7 @@
 # Ready4Hire Authentication - Implementation Complete ✅
 
+> **Note (docs review):** Historical implementation summary written during the auth migration. Parts of it still refer to phone OTP and to `MONGO_LOCAL_URI` (the server reads `MONGO_URI`). See the [main README](../README.md) for the current setup.
+
 ## Summary
 
 Full Firebase Email/Password and Google Sign-In authentication system has been implemented for Ready4Hire with:

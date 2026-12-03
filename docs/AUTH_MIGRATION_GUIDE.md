@@ -1,5 +1,7 @@
 # Ready4Hire Authentication Migration: Phone OTP → Email/Password + Google
 
+> **Note (docs review):** Historical change log for the move from phone OTP to Email/Password and Google sign-in. Some error messages listed here differ from the current code, and Google login now creates a missing profile instead of failing. See the [main README](../README.md) for the current setup.
+
 ## Overview
 
 The authentication system has been **migrated from Phone OTP to Email/Password with Google Sign-In** to avoid the 10 OTP per day limitation.

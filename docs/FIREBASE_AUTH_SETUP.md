@@ -1,5 +1,7 @@
 # Ready4Hire Authentication Setup Guide
 
+> **Note (docs review):** Steps 1 to 6 still match the code. Step 7, the frontend flow diagram, the `phone` field, the Security section and the OTP troubleshooting describe an earlier phone-OTP flow that was replaced by Email/Password and Google sign-in. CORS currently allows any origin. See the [main README](../README.md) for the verified setup.
+
 ## Overview
 
 This document explains how to set up Firebase Email/Password and Google Sign-In authentication for Ready4Hire.

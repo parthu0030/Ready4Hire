@@ -1,5 +1,7 @@
 # Ready4Hire Firebase Auth - Setup Checklist
 
+> **Note (docs review):** The server reads `MONGO_URI`, not `MONGO_LOCAL_URI`, and also needs `GROQ_API_KEY`. The signup and login test steps below describe the earlier phone-OTP flow; the current app uses Email/Password and Google sign-in. See the [main README](../README.md) for the verified setup.
+
 ## Pre-Implementation Checklist
 
 Before running the application, complete these steps:
